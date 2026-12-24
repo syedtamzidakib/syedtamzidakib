@@ -1,0 +1,30 @@
+# Redraws the contribution snake once a day and stores it on the "output" branch.
+name: Snake
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#946800&color_dots=#ebedf0,#fde68a,#facc15,#d29300,#805a00
+            dist/snake-dark.svg?color_snake=#facc15&color_dots=#161b22,#4d3b06,#946800,#d29300,#fde047
+      - name: Publish the pictures
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Update snake"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" output
