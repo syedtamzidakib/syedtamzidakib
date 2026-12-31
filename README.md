@@ -2,7 +2,7 @@
 
 ### Things I've built
 
-All six run in your browser. Wanna Park and Vibe Compilers sleep when nobody is around, so give those two up to a minute to wake up.
+PharmEasy isn't online yet, so its card opens the screenshots. The rest run in your browser. Wanna Park and Vibe Compilers sleep when nobody is around, so give those two up to a minute to wake up.
 
 <p align="center">
 <a href="https://wanna-park.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wanna-park-dark.svg"><img alt="Wanna Park: smart parking for Sylhet, built with PHP, MySQL, JavaScript and Leaflet" src="assets/wanna-park-light.svg" width="410"></picture></a>
@@ -10,6 +10,7 @@ All six run in your browser. Wanna Park and Vibe Compilers sleep when nobody is 
 <a href="https://syedtamzidakib.github.io/perameter-app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perameter-dark.svg"><img alt="PERAmeter: 22 student tools and a meter that shows how heavy today is, built with JavaScript, HTML and CSS" src="assets/perameter-light.svg" width="410"></picture></a>
 <a href="https://syedtamzidakib.github.io/shongshar-app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shongshar-dark.svg"><img alt="Shongshar: a free app for running a home in Bangladesh, in Bangla and English, built with JavaScript, HTML and CSS" src="assets/shongshar-light.svg" width="410"></picture></a>
 <a href="https://syedtamzidakib.github.io/typelag/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/typelag-dark.svg"><img alt="TypeLag: a typing speed test where you race your own best, built with JavaScript, HTML and CSS" src="assets/typelag-light.svg" width="410"></picture></a>
+<a href="https://github.com/syedtamzidakib/pharmeasy-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pharmeasy-dark.svg"><img alt="PharmEasy: an online pharmacy student project made with Armaan, built with PHP, MySQL, Bootstrap and Chart.js" src="assets/pharmeasy-light.svg" width="410"></picture></a>
 <a href="https://syedtamzidakib.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img alt="Portfolio: my work, skills and résumé, with a parking game and a tiny compiler to play with" src="assets/portfolio-light.svg" width="410"></picture></a>
 </p>
 
@@ -23,6 +24,8 @@ All six run in your browser. Wanna Park and Vibe Compilers sleep when nobody is 
 <b>Shongshar</b>: <a href="https://syedtamzidakib.github.io/shongshar-app/">open the app</a> · <a href="https://github.com/syedtamzidakib/shongshar-app">code</a>
 <br>
 <b>TypeLag</b>: <a href="https://syedtamzidakib.github.io/typelag/">open the site</a> · <a href="https://github.com/syedtamzidakib/typelag">code</a>
+<br>
+<b>PharmEasy</b>: <a href="https://github.com/syedtamzidakib/pharmeasy-showcase">screenshots</a>
 <br>
 <b>Portfolio</b>: <a href="https://syedtamzidakib.netlify.app/">live site</a>
 </p>
